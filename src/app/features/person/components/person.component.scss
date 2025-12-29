@@ -1,0 +1,127 @@
+@import 'empty-image';
+
+.container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding-bottom: 20px;
+
+    .first-column {
+        max-width: 300px;
+
+        img {
+            border-radius: 10px;
+            padding-bottom: 10px;
+        }
+
+        .personal-info {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+
+            .alsoKnownAs {
+                list-style-type: none;
+                padding-left: 0px;
+            }
+
+            div {
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+
+                span:first-child {
+                    font-weight: bold;
+                }
+            }
+        }
+    }
+
+    .second-column {
+        width: calc(100% - 300px);
+
+        p.readmore {
+            margin-bottom: 0px;
+        }
+
+        p.readmore + a {
+            text-decoration: none;
+        }
+
+        .media-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .media-item {
+            display: flex;
+            flex-direction: column;
+
+            a > span {
+                font-weight: normal;
+            }
+
+            .media-item-role > div > span:first-child{
+                color: rgba(0,0,0,.5);
+            }
+
+            .media-item-role {
+                display: flex;
+                flex-direction: column;
+            }
+
+            a {
+                text-decoration: none;
+                color: black;
+                font-weight: bold;
+            }
+
+            a:hover {
+                color: blue
+            }
+        }
+    }
+
+    .known-for-container {
+        display: flex;
+        gap: 10px;
+        overflow-y: hidden;
+        overflow-x: auto;
+        padding-bottom: 10px;
+
+        .card {
+            border-radius: 15px;
+            border: 1px solid rgba(227, 227, 227, 1);
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, .1);
+            width: 138px;
+            min-width: 138px;
+        }
+
+        .media-text {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            padding: 5px 10px 3px 10px;
+
+            a {
+                text-decoration: none;
+                color: black;
+            }
+
+            a:hover {
+                color: blue
+            }
+
+            .media-name {
+                font-weight: normal;
+            }
+
+            span {
+                font-size: smaller;
+            }
+        }
+    }
+}
